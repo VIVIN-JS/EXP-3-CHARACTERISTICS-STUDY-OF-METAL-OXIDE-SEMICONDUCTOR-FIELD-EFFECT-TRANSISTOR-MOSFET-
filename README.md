@@ -49,7 +49,8 @@ B. Drain Characteristics
 17.	Identify the cut-off, linear and saturation regions.
 18.	Determine the drain resistance rd from the slope of the drain characteristic.
 6. OBSERVATION
-<img width="1917" height="1018" alt="Screenshot 2026-12-02 113713" src="https://github.com/user-attachments/assets/0800b2b5-abb4-4030-a1d9-e20ff46431a3" />
+<img width="1917" height="1020" alt="Screenshot 2026-12-02 113734" src="https://github.com/user-attachments/assets/565c4635-3e5c-4764-bbfd-3ac1b6c4b1cd" />
+
 
 A. Transfer Characteristics
 S. No.	VGS (V)	VDS (V)	ID (mA)
